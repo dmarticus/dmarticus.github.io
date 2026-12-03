@@ -1171,6 +1171,10 @@ blockquote {
     color: var(--text-secondary);
 }
 
+blockquote > * + * {
+    margin-top: 1em;
+}
+
 /* --- Footnotes --- */
 .main-content .footnotes {
     margin-top: 48px;
