@@ -27,4 +27,4 @@ _(The message is lightly edited for clarity)_
 >
 > Dylan
 
-On a positive note, I'm extremely excited to announce my next move, but I'm keeping it on the DL for now since it's a lil bit of a secret (not for long, though) Stay tuned for more updates!
+On a positive note, I'm extremely excited to announce my next move, but I'm keeping it on the DL for now since it's a lil bit of a secret (not for long, though). Stay tuned for more updates!
