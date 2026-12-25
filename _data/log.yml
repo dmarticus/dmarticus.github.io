@@ -2743,3 +2743,39 @@
   rating: 3.0
   note: Finally a good Christmas movie
   letterboxd: https://letterboxd.com/dmarticus/film/less-than-zero/
+- date: '2026-12-24'
+  type: movie
+  title: Kinds of Kindness
+  year: 2024
+  creator: Yorgos Lanthimos
+  rating: 3.5
+  letterboxd: https://letterboxd.com/dmarticus/film/kinds-of-kindness/
+- date: '2026-12-24'
+  type: movie
+  title: Nosferatu
+  year: 2024
+  creator: Robert Eggers
+  rating: 3.5
+  letterboxd: https://letterboxd.com/dmarticus/film/nosferatu-2024/
+- date: '2026-12-24'
+  type: movie
+  title: Past Lives
+  year: 2023
+  creator: Celine Song
+  rating: 4.0
+  letterboxd: https://letterboxd.com/dmarticus/film/past-lives/
+- date: '2026-12-24'
+  type: movie
+  title: Poor Things
+  year: 2023
+  creator: Yorgos Lanthimos
+  rating: 4.0
+  letterboxd: https://letterboxd.com/dmarticus/film/poor-things-2023/
+- date: '2026-12-24'
+  type: movie
+  title: Project Hail Mary
+  year: 2026
+  creator: Phil Lord, Christopher Miller
+  rating: 3.5
+  note: Gosling is obviously goated but the blinded me with science shtick got old
+  letterboxd: https://letterboxd.com/dmarticus/film/project-hail-mary/
